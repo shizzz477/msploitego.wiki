@@ -60,4 +60,5 @@ To Web File\[from Nikto Detail\] | Nikto Detail | conversion | creates a Web Fil
 To URL\[from Web Dir\] | Web Directory | conversion | creates a URL entity
 To Website\[from Web Service\] | Web Service | conversion | creates a Web Service entity
 
-
+## Known Issues
+* some Metasploit enitities like loot files sometimes contain a bad character which the MaltegoTransform class cannot process. This causes an exception and nothing returned. I've beaten my head against the wall trying to 'cleanse'/decode the data but to no avail.
